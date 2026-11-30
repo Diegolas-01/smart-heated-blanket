@@ -1,0 +1,43 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Compilación C/C++ y binarios de firmware
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# Editores e IDEs (VS Code, etc.)
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# Hardware (backups y temporales de KiCad / EasyEDA)
+*-backups/
+*.bak
+*.lck
+*.tmp
+fp-info-cache
+
+# App web (por si en el futuro usas dependencias o variables de entorno)
+node_modules/
+dist/
+.env
+.env.local
+
+# Archivos del sistema operativo (Windows / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs y temporales
+*.log
+*~
